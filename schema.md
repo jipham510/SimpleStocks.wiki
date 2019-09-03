@@ -6,6 +6,7 @@
 |username|string|not null, indexed, unique|
 |email|string|not null, indexed, unique|
 |password_digest|string|not null|
+|balance|float|not null|
 |session_token|string|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
@@ -19,7 +20,7 @@
 |-|-|-|
 |id|integer|not null, primary key|
 |stock_name|string|not null, indexed, unique|
-|description|string|not null|
+|description|text|not null|
 |price|float|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
@@ -35,3 +36,13 @@
 |updated_at|datetime|not null|
 - index on user_id, unique: true
 - index on stock_name, unique: true
+
+## ```deposit ```
+|column name|data type| details|
+|-|-|-|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed, unique|
+|deposit_money|float|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+- index on user_id, unique: true

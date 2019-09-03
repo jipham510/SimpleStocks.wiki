@@ -4,13 +4,11 @@
       1: {
         id: 1,
         username: "WelshPidgeon",
-        password_digest: "asdfasdfasdfawefrfawr",
         balance: 100000
       },
       2: {
         id: 2,
         username: "ScandinavianPidgeon",
-        password_digest: "qreweteryertyrty",
         balance: 1000
       }
     },

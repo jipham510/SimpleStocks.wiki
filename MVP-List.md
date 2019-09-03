@@ -1,6 +1,3 @@
-Welcome to the SimpleStocks wiki!
-
-
 # MVP List
 SimpleStock is an investment app which simplifies stock trading and lets users practice investing for free.
 

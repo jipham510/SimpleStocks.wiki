@@ -1,6 +1,3 @@
-# MVP List
-SimpleStock is an investment app which simplifies stock trading and lets users practice investing for free.
-
 ## 1) Host on Heroku
 ## 2) New account creation, login, and guest/demo login (2 days)
    - Users can sign up, sign in, log out

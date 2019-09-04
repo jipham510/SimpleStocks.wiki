@@ -30,51 +30,56 @@
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
-|user_id|integer|not null, indexed, unique|
-|stock_name|integer|not null, indexed, unique|
+|user_id|integer|not null, indexed|
+|stock_name|integer|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-- index on user_id, unique: true
-- index on stock_name, unique: true
-
-## ```deposit ```
-|column name|data type| details|
-|-|-|-|
-|id|integer|not null, primary key|
-|user_id|integer|not null, indexed, unique|
-|deposit_money|float|not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-- index on user_id, unique: true
+- index on user_id
+- index on stock_name
 
 ## ```deposits ```
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
-|user_id|integer|not null, indexed, unique|
+|user_id|integer|not null, indexed|
 |deposit_money|float|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-- index on user_id, unique: true
+- index on user_id
 
 ## ```UserBuysStocks ```
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
-|user_id|integer|not null, indexed, unique|
+|user_id|integer|not null, indexed|
 |stock|string|not null|
 |time_bought|dateTime|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-- index on user_id, unique: true
+- index on user_id
+- index on stock
 
 ## ```UserSellsStocks ```
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
-|user_id|integer|not null, indexed, unique|
+|user_id|integer|not null, indexed|
 |stock|string|not null|
 |time_sells|dateTime|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-- index on user_id, unique: true
+- index on user_id
+- index on stock
+
+
+## ```UserOwnsStocks ```
+|column name|data type| details|
+|-|-|-|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed|
+|stock|string|not null|
+|time_sells|dateTime|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+- index on user_id
+- index on stock

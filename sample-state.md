@@ -32,6 +32,12 @@
          time_sold: // date object
       }
     }, 
+    deposits {
+      1: {
+         user_id: 2,
+         deposit_money: "100.00",
+      }
+    }, 
     watches: {
        user_id: 1,
        stock: "FB"

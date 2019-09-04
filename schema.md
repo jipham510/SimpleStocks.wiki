@@ -46,3 +46,35 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 - index on user_id, unique: true
+
+## ```deposits ```
+|column name|data type| details|
+|-|-|-|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed, unique|
+|deposit_money|float|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+- index on user_id, unique: true
+
+## ```UserBuysStocks ```
+|column name|data type| details|
+|-|-|-|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed, unique|
+|stock|string|not null|
+|time_bought|dateTime|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+- index on user_id, unique: true
+
+## ```UserSellsStocks ```
+|column name|data type| details|
+|-|-|-|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed, unique|
+|stock|string|not null|
+|time_sells|dateTime|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+- index on user_id, unique: true

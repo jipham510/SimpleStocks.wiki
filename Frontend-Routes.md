@@ -8,23 +8,19 @@ Our components are organized as follows:
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
-* ```/```
+* ```/```(when not logged in)
   * ```Splash```
-
+* ```/``` (when logged in)
+  * ```portfolio```
+  * ```Watchlist```
+  * ```search```
 * ```/login```
   * ```SessionForm```
 * ```/signup```
   * ```SessionForm```
-* ```/feed```
-ChirpIndex
-ChirpIndexItem
-/users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
-/chirps/new
-ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
+* ```/users/:userId```
+  * ``` ProfileComponent ```
+  * ```StockIndex```
+    * ```StockIndexItem```
+* ```/stocks/:stockId```
+  * ```StockShow```

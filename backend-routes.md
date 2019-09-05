@@ -4,7 +4,7 @@
 * ```GET / StaticPagesController#root```
 ## API Endpoints
 ### ```users```
-* ```GET /api/users``` - not sure if I need this, does robinhood have a users search feature?
+* ```GET /api/users``` - **WIP** not sure if I need this, does robinhood have a users search feature?
 * ```POST /api/users``` - sign up
 ### ```session```
 * ```POST /api/session``` - log in

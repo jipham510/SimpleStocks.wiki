@@ -7,6 +7,8 @@
 |email|string|not null, indexed, unique|
 |password_digest|string|not null|
 |balance|float|not null|
+|first_name|string|not null|
+|last_name|string|not null|
 |session_token|string|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
@@ -22,6 +24,7 @@
 |stock_name|string|not null, indexed, unique|
 |description|text|not null|
 |price|float|not null|
+|number_of_shares|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 - index on stock_name, unique: true
@@ -31,11 +34,11 @@
 |-|-|-|
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed|
-|stock_name|integer|not null, indexed|
+|stock_id|integer|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 - index on user_id
-- index on stock_name
+- index on stock_id
 
 ## ```deposits ```
 |column name|data type| details|
@@ -47,39 +50,16 @@
 |updated_at|datetime|not null|
 - index on user_id
 
-## ```UserBuysStocks ```
+## ```Orders ```
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed|
-|stock|string|not null|
-|time_bought|dateTime|not null|
+|stock_id|integer|not null,indexed|
+|date_bought|date|not null|
+|price_bought|float|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 - index on user_id
-- index on stock
+- index on stock_id
 
-## ```UserSellsStocks ```
-|column name|data type| details|
-|-|-|-|
-|id|integer|not null, primary key|
-|user_id|integer|not null, indexed|
-|stock|string|not null|
-|time_sells|dateTime|not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-- index on user_id
-- index on stock
-
-
-## ```UserOwnsStocks ```
-|column name|data type| details|
-|-|-|-|
-|id|integer|not null, primary key|
-|user_id|integer|not null, indexed|
-|stock|string|not null|
-|time_sells|dateTime|not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-- index on user_id
-- index on stock

@@ -62,3 +62,14 @@
 - index on user_id
 - index on stock_id
 
+## ```portfolio_snapshot ```
+|column name|data type| details|
+|-|-|-|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed|
+|balance|float|not null, indexed|
+|snapshot_date|date|not null|
+|price_bought|float|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+- index on user_id

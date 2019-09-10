@@ -11,7 +11,7 @@
       },
     },
     stocks: {
-      1: {
+      FB: {
         id: 1,
         stockName: "Facebook",
         ticker: "FB",

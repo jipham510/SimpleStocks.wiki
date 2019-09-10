@@ -20,7 +20,7 @@
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
-|stock_name|string|not null|
+|name|string|not null|
 |ticker|string|not null, indexed, unique
 |description|text|not null|
 |number_of_shares|integer|not null|

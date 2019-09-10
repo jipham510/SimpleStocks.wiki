@@ -36,6 +36,8 @@
 |stock_id|integer|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+- ```user_id``` references ```users```
+- ```stock_id``` references ```stocks```
 - index on user_id
 - index on stock_id
 
@@ -47,6 +49,7 @@
 |deposit_money|float|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+- ```user_id``` references ```users```
 - index on user_id
 
 ## ```orders ```
@@ -59,6 +62,8 @@
 |price_bought|float|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+- ```user_id``` references ```users```
+- ```stock_id``` references ```stocks```
 - index on user_id
 - index on stock_id
 
@@ -72,4 +77,5 @@
 |price_bought|float|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+- ```user_id``` references ```users```
 - index on user_id

@@ -33,13 +33,13 @@
 |-|-|-|
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed|
-|stock_id|integer|not null, indexed|
+|ticker|string|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 - ```user_id``` references ```users```
-- ```stock_id``` references ```stocks```
+- ```ticker``` references ```stocks```
 - index on user_id
-- index on stock_id
+- index on ticker
 
 ## ```deposits ```
 |column name|data type| details|
@@ -57,15 +57,15 @@
 |-|-|-|
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed|
-|stock_id|integer|not null,indexed|
+|ticker|string|not null,indexed|
 |order_type|string|not null|
 |price_bought|float|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 - ```user_id``` references ```users```
-- ```stock_id``` references ```stocks```
+- ```ticker``` references ```stocks```
 - index on user_id
-- index on stock_id
+- index on ticker
 
 ## ```portfolio_snapshot ```
 |column name|data type| details|

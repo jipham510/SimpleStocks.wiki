@@ -22,7 +22,6 @@
 |id|integer|not null, primary key|
 |name|string|not null|
 |ticker|string|not null, indexed, unique
-|description|text|not null|
 |number_of_shares|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
